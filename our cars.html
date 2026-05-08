@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Cars</title>
+
+<style>
+body {
+  margin: 0;
+  background-color: black;
+  font-family: Arial;
+
+ 
+}
+#h1{
+  text-align: center;
+  color:orange;
+}
+#h3{
+  text-align: center;
+  color:white;
+}
+/* SLIDER */
+.slider {
+  position: relative;
+  width: 90%;
+  margin: 50px auto;
+  overflow: hidden;
+}
+
+.slider-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.slider-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.card {
+  min-width: 300px;
+  margin: 0 15px;
+  background:black ;
+  border-radius: 15px;
+  overflow: hidden;
+  color: white;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.price {
+  color: orange;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+/* BUTTON */
+.btn {
+  display: block;
+  text-align: center;
+  background: green;
+  color: black;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: white; 
+}
+
+/* return home button */
+#btn-home {
+  position: absolute;
+  left: 8px;
+  top: 2%;
+  background: orange;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 3px;
+}
+#btn-home:hover{
+  background-color: white;
+}
+/* cars scroll */
+button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: orange;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 18px;
+  z-index: 10;
+}
+
+.prev { 
+     left: 4px;
+     color: black;
+    }
+.next { 
+    right: 4px; 
+    color: black;
+}
+
+footer {
+
+     text-align: center;
+     padding: 20px;
+     background: black;
+     color: orange;
+
+ }
+ 
+ .footer-dark {
+    background-color: black;
+    padding: 50px 0 20px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+	border-top:1px solid greenyellow;
+}
+
+/* Icons Social Media */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.social-link img {
+    width: 30px;
+    height: 30px;
+    /* Rddhom bydin f l-bedya */
+    filter: brightness(0) invert(1);
+    transition: all 0.5s ease;
+}
+
+/* Hover: Rjou3 l-alwan l-asliya */
+.social-link:hover img {
+    filter: brightness(1) invert(0);
+    transform: scale(1.2);
+}
+
+/* Section Contact (Loc & Tel) */
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color:white;
+}
+
+.contact-item .material-symbols-outlined {
+    color:orange; /* Icons bydin */
+    font-size: 20px;
+}
+
+.contact-item p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.copyright {
+    color:orange;
+    font-size: 17px;
+    border-top: 1px solid greenyellow;
+    padding-top: 20px;
+    width: 80%;
+    margin: 0 auto;
+}
+</style>
+</head>
+
+<body>
+  <section>
+<h1 id="h1">Our luxury Cars</h1>
+  <h3 id="h3">Rent Your Favorite Car Now & Enjoy Your Ride </h3>
+<div class="slider">
+  <button class="prev"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M400-80 0-480l400-400 71 71-329 329 329 329-71 71Z"/></svg></button>
+
+  <div class="slider-container" id="slider1">
+    
+    
+    <!--Brabus-->
+     <div class="card">
+      <img src="our cars/Brabus p 900.jpeg">
+      <div class="card-content">
+        <h3>Brabus p 900</h3>
+        <p>Automatic • Petrol • 4 seats</p>
+        <div class="price">1000€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Mercedes-AMG G 63-->
+     <div class="card">
+      <img src="our cars/Mercedes-AMG G 63.jpeg">
+      <div class="card-content">
+        <h3>Mercedes-AMG G 63</h3>
+        <p>Automatic • Diesel/Petrol • 5 seats</p>
+        <div class="price">1000€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Bently-->
+     <div class="card">
+      <img src="our cars/Bently Continental GT.jpeg">
+      <div class="card-content">
+        <h3>Bently Continental GT</h3>
+        <p>Automatic • Diesel/Petrol • 4 seats</p>
+        <div class="price">3000€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Maybach S 580-->
+     <div class="card">
+      <img src="our cars/Mercedes Maybach S 580.jpeg">
+      <div class="card-content">
+        <h3>Mercedes Maybach S 580</h3>
+        <p>Manual • Diesel • 5 seats</p>
+        <div class="price">1000€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Limousine-->
+     <div class="card">
+      <img src="our cars/Limousine.jpeg">
+      <div class="card-content">
+        <h3>Limousine</h3>
+        <p>Automatic • Petrol • 8 seats</p>
+        <div class="price">900€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Audi RS6 ABT -->
+    <div class="card">
+      <img src="our cars/Audi RS6 ABT.jpeg">
+      <div class="card-content">
+        <h3>Audi RS6 ABT</h3>
+        <p>Automatic • Petrol • 5 seats</p>
+        <div class="price">800€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- AMG -->
+    <div class="card">
+      <img src="our cars/Mercedes AMG GT 63.jpeg">
+      <div class="card-content">
+        <h3>Mercedes AMG GT 63</h3>
+        <p>Automatic • Petrol • 4 seats</p>
+        <div class="price">700€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- rs3 ABT -->
+    <div class="card">
+      <img src="our cars/Audi RS3 ABT.jpeg">
+      <div class="card-content">
+        <h3>Audi RS3 ABT</h3>
+        <p>Automatic • Petrol • 5 seats</p>
+        <div class="price">700€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!--maserati-->
+     <div class="our cars/card">
+      <img src="Maserati Royale.jpeg">
+      <div class="card-content">
+        <h3>Maserati Royale</h3>
+        <p>Automatic • Diesel/Petrol • 5 seats</p>
+        <div class="price">800€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- BMW 5 -->
+    <div class="card">
+      <img src="our cars/BMW 5 Serie.jpeg">
+      <div class="card-content">
+        <h3>BMW 5 Serie</h3>
+        <p>Automatic • Diesel/Petrol • 5 seats</p>
+        <div class="price">300€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- BMW m4 -->
+    <div class="card">
+      <img src="our cars/BMW m4.jpeg">
+      <div class="card-content">
+        <h3>BMW m4</h3>
+        <p>Manual • Petrol • 4 seats</p>
+        <div class="price">600€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+ 
+    <!-- Porsche Cayenne -->
+    <div class="card">
+      <img src="our cars/Porsche Cayenne.jpeg">
+      <div class="card-content">
+        <h3>Porsche Cayenne</h3>
+        <p>Automatic • Petrol • 5 seats</p>
+        <div class="price">600€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Touareg -->
+    <div class="card">
+      <img src="our cars/Volkswagen Touareg.jpeg">
+      <div class="card-content">
+        <h3>Volkswagen Touareg</h3>
+        <p>Automatic • Diesel • 5 seats</p>
+        <div class="price">300€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Range Rover -->
+    <div class="card">
+      <img src="our cars/Range Rover.jpeg">
+      <div class="card-content">
+        <h3>Range Rover</h3>
+        <p>Automatic • Diesel/Petrol • 5 seats</p>
+        <div class="price">700€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Tesla -->
+    <div class="card">
+      <img src="our cars/Tesla.jpeg">
+      <div class="card-content">
+        <h3>Tesla </h3>
+        <p>Automatic • Electric • 5 seats</p>
+        <div class="price">200€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+  <button class="next"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg></button>
+</div>
+</section>
+
+<section>
+<h1 id="h1">Our Pick Ups</h1>
+    <h3 id="h3">Pick Ups for Desert Racing s lovers </h3>
+<div class="slider">
+  <button class="prev"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M400-80 0-480l400-400 71 71-329 329 329 329-71 71Z"/></svg></button>
+
+  <div class="slider-container" id="slider2">
+    <!-- Raptor-->
+     <div class="card">
+      <img src="our cars/Ford Raptor.jpeg">
+      <div class="card-content">
+        <h3>Ford Raptor</h3>
+        <p>Automatic • Petrol/Diesel • 5 seats</p>
+        <div class="price">300€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- TRX-->
+     <div class="card">
+      <img src="our cars/RAM TRX.jpeg">
+      <div class="card-content">
+        <h3>RAM TRX</h3>
+        <p>Automatic • Petrol • 5 seats</p>
+        <div class="price">800€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Ford f150-->
+     <div class="card">
+      <img src="our cars/Ford F150 2024.jpeg">
+      <div class="card-content">
+        <h3>Ford F150 2024</h3>
+        <p>Automatic • Petrol • 5 seats</p>
+        <div class="price">300€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- GMC-->
+     <div class="card">
+      <img src="our cars/GMC.jpeg">
+      <div class="card-content">
+        <h3>GMC</h3>
+        <p>Automatic • Petrol/Diesel • 5 seats</p>
+        <div class="price">500€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Chevrolet Silverado-->
+     <div class="card">
+      <img src="our cars/Chevrolet Silverado.jpeg">
+      <div class="card-content">
+        <h3>Chevrolet Silverado</h3>
+        <p>Automatic • Petrol/Diesel • 5 seats</p>
+        <div class="price">300€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!--Tacoma -->
+     <div class="card">
+      <img src="our cars/Toyota Tacoma.jpeg">
+      <div class="card-content">
+        <h3>Toyota Tacoma</h3>
+        <p>Manual/auto • Petrol/Diesel • 4 seats</p>
+        <div class="price">200€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    
+    
+  <button class="next"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg></button>
+</div>
+</section>
+
+<section>
+<h1 id="h1">Discover Our Special New Offer</h1>
+<h3 id="h3"> Earthmoving Equipment </h3>
+<div class="slider">
+  <button class="prev"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M400-80 0-480l400-400 71 71-329 329 329 329-71 71Z"/></svg></button>
+
+  <div class="slider-container" id="slider3">
+    <!-- -->
+     <div class="card">
+      <img src="our cars/JCB Backhoe Loade.jpeg">
+      <div class="card-content">
+        <h3>JCB Backhoe Loade</h3>
+        <div class="price">300€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!--Excavator 3-->
+     <div class="card">
+      <img src="our cars/Excavator 3.jpeg">
+      <div class="card-content">
+        <h3>Excavator 3</h3>
+        <div class="price">400€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!-- Boom Lift-->
+     <div class="card">
+      <img src="our cars/Boom Lift.jpeg">
+      <div class="card-content">
+        <h3>Boom Lift</h3>
+        <div class="price">200€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    <!--Forklift Truck -->
+     <div class="card">
+      <img src="our cars/Forklift Truck.jpeg">
+      <div class="card-content">
+        <h3>Forklift Truck</h3>
+        <div class="price">200€/day</div>
+        <a href="formulaire-client.html" class="btn">Rent Now</a>
+      </div>
+    </div>
+    
+  <button class="next"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg></button>
+</div>
+</section>
+     <!-- return home -->
+<a href="projet-location.html" id="btn-home"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m313-440 224 224-57 56-320-320 320-320 57 56-224 224h487v80H313Z"/></svg></a>
+
+ <script>
+  // 1. On récupère tous les éléments qui ont la classe "slider"
+  const tousLesSliders = document.querySelectorAll('.slider');
+
+  // 2. On fait une boucle : pour chaque slider (qu'on appelle "s")
+  tousLesSliders.forEach(s => {
+    
+    // On cherche les boutons et la zone de défilement uniquement DANS ce slider "s"
+    const boutonSuivant = s.querySelector('.next');
+    const boutonPrecedent = s.querySelector('.prev');
+    const zoneDefilement = s.querySelector('.slider-container');
+
+    // Quand on clique sur le bouton suivant de ce slider
+    boutonSuivant.onclick = function() {
+      zoneDefilement.scrollBy({ left: 330, behavior: 'smooth' });
+    };
+
+    // Quand on clique sur le bouton précédent de ce slider
+    boutonPrecedent.onclick = function() {
+      zoneDefilement.scrollBy({ left: -330, behavior: 'smooth' });
+    };
+  });
+
+  </script>
+
+    <footer class="footer-dark">
+        <div class="footer-container">
+            <div class="social-icons">
+                <a href="https://watsapp.com" target="_blank" class="social-link">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+                </a>
+                <a href="https://instagram.com" target="_blank" class="social-link">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg"
+                        alt="Instagram">
+                </a>
+                <a href="https://facebook.com" target="_blank" class="social-link">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg"
+                        alt="Facebook">
+                </a>
+            </div>
+
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <p>+30 Rue Hay Raiad, Agadir 82000</p>
+                </div>
+                <div class="contact-item">
+                    <span class="material-symbols-outlined">call</span>
+                    <p>+212 612 131 415</p>
+                </div>
+            </div>
+
+            <p class="copyright">&copy; 2026 BlackHorse Rent Cars</p>
+        </div>
+    </footer>
+ </body>
+</html>

@@ -1,0 +1,100 @@
+section{padding:20px;
+background-color:#f8f9fa; 
+font-family:Arial;
+}
+
+h3{color:white;
+background-color:orange;
+text-align:center;
+padding:50px;
+font-family:verdana;
+font-size:27px;
+
+}
+.titre{font-size:24px;
+font-weight:bold;
+}
+.carte{border:1px solid #e0e0e0;
+border-radius:12px;
+padding:20px;
+box-shadow : 0 4px 6px rgba(0,0,0,0.05);
+display:flex;
+align-items:center;
+background-color:white; 
+}
+.info p {margin:0;
+line-height:1.5;
+color:#333;
+}
+
+
+
+.cercle{background-color:#FF8C00;
+width:50px;
+height:50px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:24px;
+margin-right:20px;
+box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+.attributs{font-size:0.9em;
+color:#757575
+}
+
+label{
+display:block;
+font-weight:600;
+margin-bottom:8px;
+color:#444;
+}
+input,textarea{padding:12px;
+border:1px solid #ddd;
+border-radius:4px;
+font-size:14px;
+box-sizing:border-box;
+outline:none;
+color:#718096;
+}
+.formulaire{border:2px solid #e0e0e0;
+border-radius:12px;
+padding:20px;
+margin-bottom:20px;
+box-shadow : 0 4px 6px rgba(0,0,0,0.05);
+display:block;
+background-color:white; 
+}
+
+.group{line-height:1.5;}
+.group input{width:100%;
+margin-bottom:17px;
+}
+
+input:focus,textarea:focus{border-color:red;}
+
+#envoy{text-align:center;
+width:240px;
+line-height:2;
+background-color:orange;
+font-weight:bold;
+border-radius:12px;
+}
+#envoy:active{background-color:green;}
+#btn-home {
+  position: absolute;
+  bottom: 2%;
+  background: orange;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 3px;
+}
+footer {
+     text-align: center;
+     padding: 20px;
+     background: black;
+     color: orange;
+ }
